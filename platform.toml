@@ -1,0 +1,7 @@
+# Settings for lwlabs
+type = "web"
+port = 8000
+health = "/"
+size = "medium"
+storage = "1gb"
+storage_path = "/data"
